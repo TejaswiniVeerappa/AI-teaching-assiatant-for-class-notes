@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+*.egg
+
+# Environments
+.env
+.venv/
+venv/
+ENV/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Build / Dist
+build/
+dist/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# App caches and temp
+.tmp/
+.cache/
+logs/
+
+# Model / dataset caches (user-local)
+cache/
+hf_cache/
+**/.huggingface/
+**/huggingface/
+**/models/
+
+# Streamlit
+.streamlit/
+
+# Downloads/outputs
+*.md.tmp
+*.txt.tmp
